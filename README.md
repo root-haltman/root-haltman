@@ -1,16 +1,21 @@
-## Hi there 👋
+<div align="center">
+  
+<img src="https://haltman.io/haltman-logo.png" width="64" height="64" alt="Haltman logo" />
+<br>
+<sub>
+root@haltman.io · root@haltman.org
+</sub>
 
-<!--
-**root-haltman/root-haltman** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+</div>
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+
+#
+
+This profile exists to reduce the risk of **organization lockout**.
+
+If a personal account owned by one member is affected, lost, compromised, suspended, or otherwise inaccessible, the organization should not disappear with it. ORG continuity must remain protected so other legitimate, unrestricted members can keep maintaining repositories, issues, releases, public infrastructure, and free software.
+
+This profile is **not** meant to bypass GitHub restrictions, bans, or platform policies.  
+It exists to prevent an entire organization from dying because it depended on a single human account.
